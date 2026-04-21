@@ -1,0 +1,69 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+  }
+  
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Card */
+  .form-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+  
+  /* Input */
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  /* Error */
+  .error-input {
+    border-color: red;
+  }
+  
+  .error {
+    color: red;
+    font-size: 12px;
+  }
+  
+  /* Error summary */
+  .error-summary {
+    background: #ffe5e5;
+    color: red;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+  
+  /* Button */
+  button {
+    width: 100%;
+    padding: 10px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* Success */
+  .success {
+    color: green;
+    margin-top: 10px;
+  }
